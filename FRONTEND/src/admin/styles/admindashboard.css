@@ -1,0 +1,81 @@
+/* ----------- MAIN PAGE WRAPPER ----------- */
+  /* body {
+           font-family: 'Arial', sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #484444;
+    /* background: linear-gradient(135deg, #3f87a6, #ebf8e1, #f69d3c); */
+;  /* 👈 soft light background */
+  /* } */ */
+
+.admin-page {
+  margin-left: 220px;       /* Sidebar ke hisab se space */
+  margin-top: 80px;         /* Navbar ke niche space */
+  padding: 40px;
+  background: #111;         /* Pure dark background */
+  min-height: 100vh;
+  color: #fff;
+  font-family: "Inter", Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+/* ----------- PAGE TITLE ----------- */
+.admin-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  text-align: left;
+  color: #fff;
+}
+
+/* ----------- CARD CONTAINER ----------- */
+.admin-card-container {
+  display: flex;
+  gap: 35px;
+  margin-top: 20px;
+}
+
+/* ----------- EACH CARD ----------- */
+.admin-card {
+  width: 380px;
+  background: #1b1b1b;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  cursor: pointer;
+  border: 1px solid #2c2c2c;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: #fff;
+}
+
+/* Hover animation */
+.admin-card:hover {
+  transform: translateY(-6px);
+}
+
+/* ----------- CARD BUTTON ----------- */
+.admin-btn {
+  padding: 12px 22px;
+  background: #3b82f6;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 16px;
+  margin-top: 15px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+/* Hover effect */
+.admin-btn:hover {
+  background: #2563eb;
+}
+
+/* Remove link underline for cards */
+.admin-link {
+  text-decoration: none !important;
+  color: inherit !important;
+}

@@ -1,0 +1,119 @@
+.admin-container {
+  padding: 30px;
+  margin-top: 8px;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.admin-title {
+  font-size: 28px;
+  margin-bottom: 25px;
+  font-weight: 700;
+  text-align: center;
+  color: #222;
+}
+
+.form-card,
+.table-card {
+  background: #fff;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+  margin-bottom: 30px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 4px rgba(79, 70, 229, 0.3);
+  outline: none;
+}
+
+.btn-row {
+  margin-top: 18px;
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  color: white;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.btn-add {
+  background: #4f46e5;
+}
+
+.btn-save {
+  background: #16a34a;
+}
+
+.btn-cancel {
+  background: #dc2626;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+/* Table */
+.modern-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.modern-table th,
+.modern-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.modern-table th {
+  background: #f8f8ff;
+  text-align: left;
+  font-weight: 600;
+}
+
+.btn-table {
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  border: none;
+}
+
+.btn-table.edit {
+  background: #2563eb;
+}
+
+.btn-table.delete {
+  background: #dc2626;
+}
+
+.btn-table:hover {
+  opacity: 0.85;
+}
